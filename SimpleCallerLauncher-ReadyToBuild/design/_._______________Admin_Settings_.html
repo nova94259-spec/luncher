@@ -1,0 +1,179 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تماس ساده — تنظیمات مدیر</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="161e1998ea04ca84===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'trust-blue': '#1E3A8A',
+        'on-trust-blue': '#FFFFFF',
+        'call-green': '#16A34A',
+        'on-call-green': '#002109',
+        'end-red': '#DC2626',
+        'on-end-red': '#FFFFFF',
+        'warning-amber': '#F59E0B',
+        'on-warning-amber': '#111827',
+        'light-surface': '#FAFAFA',
+        'light-surface-container': '#F0F1F1',
+        'light-surface-container-high': '#E2E2E2',
+        'light-on-surface': '#111827',
+        'light-on-surface-muted': '#2F3131',
+        'light-outline': '#454747',
+        'light-primary': '#1E3A8A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#DCE1FF',
+        'light-on-primary-container': '#00164E',
+        'dark-surface': '#111827',
+        'dark-surface-container': '#1E293B',
+        'dark-surface-container-high': '#2E303A',
+        'dark-on-surface': '#FAFAFA',
+        'dark-on-surface-muted': '#E2E2E2',
+        'dark-outline': '#AAABAB',
+        'dark-primary': '#8FA7FE',
+        'dark-on-primary': '#00164E',
+        'dark-primary-container': '#05297A',
+        'dark-on-primary-container': '#EFF0FF',
+      },
+      borderRadius: {
+        'sm': '12px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '24px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+        'mono': ['"Inter"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '0px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['24px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-lg': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-lg': ['28px', { lineHeight: '34px', letterSpacing: '0.5px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'tap-feedback': '100ms',
+        'screen-transition': '150ms',
+      },
+      transitionDelay: {
+        'tap-feedback': '0ms',
+        'screen-transition': '0ms',
+      },
+      transitionTimingFunction: {
+        'tap-feedback': 'ease-out',
+        'screen-transition': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700;800&amp;family=Inter:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    html, body { overflow-x: hidden; max-width: 100%; }
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; font-variation-settings: 'FILL' 1, 'wght' 600; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body overflow-x-hidden">
+  <div class="min-h-screen w-full md:max-w-md md:mx-auto bg-light-surface flex flex-col justify-between">
+
+    <!-- Minimal Airy Admin Header -->
+    <header class="px-page-margin pt-gutter-lg pb-gutter-md bg-light-surface border-b border-light-surface-container-high flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-[36px] text-light-primary shrink-0" aria-hidden="true">admin_panel_settings</span>
+        <h1 class="font-headline text-headline-lg-mobile text-light-primary" data-design-text-token="headline-lg-mobile">تنظیمات مدیر</h1>
+      </div>
+      <span class="px-gutter-md py-gutter-xs rounded-full bg-warning-amber text-on-warning-amber font-label text-label-sm shrink-0" data-design-text-token="label-sm">قفل با رمز</span>
+    </header>
+
+    <!-- Only 4 Clear Admin Options -->
+    <main class="flex-1 px-page-margin py-gutter-lg flex flex-col gap-gutter-md">
+
+      <!-- 1. Add/Edit Contacts -->
+      <button type="button" class="min-h-[96px] p-gutter-md rounded-lg bg-light-surface-container border border-light-surface-container-high shadow-sm flex items-center justify-between gap-gutter-md text-right active:scale-95 transition-transform duration-tap-feedback focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-warning-amber">
+        <div class="flex items-center gap-gutter-md">
+          <span class="material-symbols-outlined text-[40px] text-light-primary shrink-0" aria-hidden="true">person_add</span>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">افزودن یا ویرایش مخاطب</span>
+            <span class="font-body text-body-lg text-light-on-surface-muted" data-design-text-token="body-lg">۴ مخاطب فعال</span>
+          </div>
+        </div>
+        <span class="material-symbols-outlined text-[36px] text-light-on-surface-muted shrink-0" aria-hidden="true">chevron_left</span>
+      </button>
+
+      <!-- 2. Change PIN -->
+      <button type="button" class="min-h-[96px] p-gutter-md rounded-lg bg-light-surface-container border border-light-surface-container-high shadow-sm flex items-center justify-between gap-gutter-md text-right active:scale-95 transition-transform duration-tap-feedback focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-warning-amber">
+        <div class="flex items-center gap-gutter-md">
+          <span class="material-symbols-outlined text-[40px] text-light-primary shrink-0" aria-hidden="true">pin</span>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">تغییر رمز مدیر</span>
+            <span class="font-body text-body-lg text-light-on-surface-muted" data-design-text-token="body-lg">رمز ۴ رقمی فعال</span>
+          </div>
+        </div>
+        <span class="material-symbols-outlined text-[36px] text-light-on-surface-muted shrink-0" aria-hidden="true">chevron_left</span>
+      </button>
+
+      <!-- 3. Font Size -->
+      <button type="button" class="min-h-[96px] p-gutter-md rounded-lg bg-light-surface-container border border-light-surface-container-high shadow-sm flex items-center justify-between gap-gutter-md text-right active:scale-95 transition-transform duration-tap-feedback focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-warning-amber">
+        <div class="flex items-center gap-gutter-md">
+          <span class="material-symbols-outlined text-[40px] text-light-primary shrink-0" aria-hidden="true">format_size</span>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">اندازه نوشته</span>
+            <span class="font-body text-body-lg text-light-on-surface-muted" data-design-text-token="body-lg">بسیار بزرگ</span>
+          </div>
+        </div>
+        <span class="px-gutter-md py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-sm shrink-0" data-design-text-token="label-sm">تغییر</span>
+      </button>
+
+      <!-- 4. Language -->
+      <button type="button" class="min-h-[96px] p-gutter-md rounded-lg bg-light-surface-container border border-light-surface-container-high shadow-sm flex items-center justify-between gap-gutter-md text-right active:scale-95 transition-transform duration-tap-feedback focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-warning-amber">
+        <div class="flex items-center gap-gutter-md">
+          <span class="material-symbols-outlined text-[40px] text-light-primary shrink-0" aria-hidden="true">language</span>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">زبان برنامه</span>
+            <span class="font-body text-body-lg text-light-on-surface-muted" data-design-text-token="body-lg">فارسی</span>
+          </div>
+        </div>
+        <span class="px-gutter-md py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-sm shrink-0" data-design-text-token="label-sm">تغییر</span>
+      </button>
+
+    </main>
+
+    <!-- Exit Back to Home -->
+    <footer class="px-page-margin py-gutter-md bg-light-surface border-t border-light-surface-container-high">
+      <a href="../boot-home/BootHome.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="min-h-[80px] w-full px-gutter-lg rounded-lg bg-light-surface-container text-light-on-surface border border-light-surface-container-high shadow-sm flex items-center justify-center gap-gutter-md active:scale-95 transition-transform duration-tap-feedback focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-warning-amber">
+        <span class="material-symbols-outlined text-[36px]" aria-hidden="true">arrow_forward</span>
+        <span class="font-title text-title-lg" data-design-text-token="title-lg">بازگشت به خانه</span>
+      </a>
+    </footer>
+
+  </div>
+
+
+</body></html>

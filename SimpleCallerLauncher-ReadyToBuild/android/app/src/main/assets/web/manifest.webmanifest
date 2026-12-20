@@ -1,0 +1,10 @@
+{
+  "name": "تماس ساده — Simple Caller Launcher",
+  "short_name": "تماس ساده",
+  "description": "Phone-only Android launcher with large contacts, keypad, voice dialing, and emergency call.",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FAFAFA",
+  "theme_color": "#1E3A8A"
+}

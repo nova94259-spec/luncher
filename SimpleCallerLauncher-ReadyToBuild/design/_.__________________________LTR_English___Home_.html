@@ -1,0 +1,190 @@
+<!DOCTYPE html><html lang="en" dir="ltr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Caller — Home (English LTR)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="161e1998ea04ca84===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'trust-blue': '#1E3A8A',
+        'on-trust-blue': '#FFFFFF',
+        'call-green': '#16A34A',
+        'on-call-green': '#002109',
+        'end-red': '#DC2626',
+        'on-end-red': '#FFFFFF',
+        'warning-amber': '#F59E0B',
+        'on-warning-amber': '#111827',
+        'light-surface': '#FAFAFA',
+        'light-surface-container': '#F0F1F1',
+        'light-surface-container-high': '#E2E2E2',
+        'light-on-surface': '#111827',
+        'light-on-surface-muted': '#2F3131',
+        'light-outline': '#454747',
+        'light-primary': '#1E3A8A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#DCE1FF',
+        'light-on-primary-container': '#00164E',
+        'dark-surface': '#111827',
+        'dark-surface-container': '#1E293B',
+        'dark-surface-container-high': '#2E303A',
+        'dark-on-surface': '#FAFAFA',
+        'dark-on-surface-muted': '#E2E2E2',
+        'dark-outline': '#AAABAB',
+        'dark-primary': '#8FA7FE',
+        'dark-on-primary': '#00164E',
+        'dark-primary-container': '#05297A',
+        'dark-on-primary-container': '#EFF0FF',
+      },
+      borderRadius: {
+        'sm': '12px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '24px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+        'mono': ['"Inter"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '0px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['24px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-lg': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-lg': ['28px', { lineHeight: '34px', letterSpacing: '0.5px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'tap-feedback': '100ms',
+        'screen-transition': '150ms',
+      },
+      transitionDelay: {
+        'tap-feedback': '0ms',
+        'screen-transition': '0ms',
+      },
+      transitionTimingFunction: {
+        'tap-feedback': 'ease-out',
+        'screen-transition': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700;800&amp;family=Inter:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    html, body { overflow-x: hidden; max-width: 100%; }
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; font-variation-settings: 'FILL' 1, 'wght' 600; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body overflow-x-hidden">
+  <div class="min-h-screen w-full md:max-w-md md:mx-auto bg-light-surface flex flex-col">
+
+    <!-- Minimal Airy Top Bar -->
+    <header class="px-page-margin pt-gutter-lg pb-gutter-md bg-light-surface border-b border-light-surface-container-high flex items-center justify-between">
+      <h1 class="font-headline text-headline-lg-mobile text-light-primary" data-design-text-token="headline-lg-mobile">Simple Caller</h1>
+      <time class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container font-mono text-title-lg text-light-on-surface tabular-nums" data-design-text-token="title-lg">16:44</time>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin py-gutter-md flex flex-col gap-gutter-md">
+
+      <!-- Search Field with Voice Input -->
+      <div data-component-id="input-field-search" data-component-type="input-field" data-component-variant="search" class="min-h-[72px] p-gutter-xs ps-gutter-md rounded-lg bg-light-surface-container border border-light-surface-container-high shadow-sm flex items-center gap-gutter-sm focus-within:ring-4 focus-within:ring-warning-amber">
+        <span class="material-symbols-outlined text-[36px] text-light-on-surface-muted shrink-0" aria-hidden="true">search</span>
+        <input type="search" aria-label="Search contact name" placeholder="Search name..." class="w-full min-w-0 bg-transparent border-none font-body text-body-lg text-light-on-surface placeholder:text-light-on-surface-muted focus:ring-0">
+        <button type="button" aria-label="Voice search" class="min-h-[60px] min-w-[76px] px-gutter-md rounded-md bg-light-primary-container text-light-on-primary-container flex items-center justify-center gap-gutter-xs shrink-0 active:scale-95 transition-transform duration-tap-feedback focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-warning-amber">
+          <span class="material-symbols-outlined text-[32px] shrink-0" aria-hidden="true">mic</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Voice</span>
+        </button>
+      </div>
+
+      <!-- Obvious Tab Switcher -->
+      <nav aria-label="Calling mode" class="p-gutter-xs rounded-lg bg-light-surface-container grid grid-cols-2 gap-gutter-xs">
+        <a href="#contacts" aria-current="page" class="min-h-[68px] rounded-md bg-light-primary text-light-on-primary shadow-sm flex items-center justify-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-warning-amber">
+          <span class="material-symbols-outlined text-[32px] shrink-0" aria-hidden="true">contacts</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Contacts</span>
+        </a>
+        <a href="../keypad/Keypad.html" class="min-h-[68px] rounded-md bg-transparent text-light-on-surface flex items-center justify-center gap-gutter-sm active:scale-95 transition-transform duration-tap-feedback focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-warning-amber">
+          <span class="material-symbols-outlined text-[32px] shrink-0" aria-hidden="true">dialpad</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Keypad</span>
+        </a>
+      </nav>
+
+      <!-- Full-Screen Contact List -->
+      <ul data-component-id="list-interactive" data-component-type="list" data-component-variant="interactive" class="flex flex-col gap-gutter-sm">
+        <li>
+          <a href="../contact-detail/ContactDetail.html" class="min-h-[92px] p-gutter-md rounded-lg bg-light-surface-container border border-light-surface-container-high shadow-sm flex items-center gap-gutter-md active:scale-95 transition-transform duration-tap-feedback focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-warning-amber">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAmTUgBR3yWa-GMlgodfGOTJ5Bzh84f63yBBgofgb-U8zdPfp-PCLVpviaQtSpN1-reJr2M0WTTjlJ1Dwd6UHT2vOBA4MyVaK2LHLk6Fs5M4yvOyOzVhdfGUuqFvmWtWCmA9WKEIvnY2OWw7ZjlKA3sYcsWFhx5YXes0Wa6voICkB-gd0QOfgp6of6Z28m1LdEAlVYWvzg1EGD8iOrT45bdf3LZ3whwwDINts3z76g9iwGcjMgnQUk" alt="Maryam" class="w-[68px] h-[68px] rounded-full object-cover border-2 border-light-primary shrink-0" data-stitch-original-src="6f3606780019e8d3===../../images/avatar_maryam.jpg">
+            <div class="flex flex-col gap-gutter-xs min-w-0 flex-1">
+              <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Maryam</span>
+              <span class="font-mono text-body-lg text-light-on-surface-muted tabular-nums whitespace-nowrap" data-design-text-token="body-lg">0912 345 6789</span>
+            </div>
+            <span class="material-symbols-outlined text-[36px] text-light-primary shrink-0" aria-hidden="true">chevron_right</span>
+          </a>
+        </li>
+
+        <li>
+          <a href="../contact-detail/ContactDetail.html" class="min-h-[92px] p-gutter-md rounded-lg bg-light-surface-container border border-light-surface-container-high shadow-sm flex items-center gap-gutter-md active:scale-95 transition-transform duration-tap-feedback focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-warning-amber">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDDovPvyg_D1XC40J3AKxteTsfV05qFN4HdbXfin2EmselNSl3-Zcdle7Nr5lQPZrSI8SHeRPGIS3K8rd4DPZ4qvuqx3_TGeFDvNzMgF5ggEYw7-PRpoMBTdbyfO8tNJynbz8of_STjINkGMmaMQTyk69C10Jahnh0gd8DLgKSjMoTzHJiQMZPLWaiJ7sMuuUH2yoGDIHa0LQyQL7AupGdVBxTdekePlkJCYFZsiPyWCWv259g" alt="Ali" class="w-[68px] h-[68px] rounded-full object-cover border-2 border-light-primary shrink-0" data-stitch-original-src="7967b1759cdec7d1===../../images/avatar_ali.jpg">
+            <div class="flex flex-col gap-gutter-xs min-w-0 flex-1">
+              <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Ali (Son)</span>
+              <span class="font-mono text-body-lg text-light-on-surface-muted tabular-nums whitespace-nowrap" data-design-text-token="body-lg">0912 888 1234</span>
+            </div>
+            <span class="material-symbols-outlined text-[36px] text-light-primary shrink-0" aria-hidden="true">chevron_right</span>
+          </a>
+        </li>
+
+        <li>
+          <a href="../contact-detail/ContactDetail.html" class="min-h-[92px] p-gutter-md rounded-lg bg-light-surface-container border border-light-surface-container-high shadow-sm flex items-center gap-gutter-md active:scale-95 transition-transform duration-tap-feedback focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-warning-amber">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAkdDDIqoZ2fFHOOfJ4OaRxpq5SR1Z5dhHRe6GODkNlA24HedgkLnGEXO5nu_SlT4Jf8Xx7Z-OX5X8LxiUKVdjVSCB5QZVnodrcwB1xbCQB6mX82DaE423z_qD1jH7eYJzzgDXJNIB3Jkg4Uka9Mm0KZynk3BWdS1pGpt1eqs_stTzztNaClXcmsWbAd8XZSoJ2Fh9c4UZrUDEnGjBN41oX6ECBAqBrGFsPMmaC9Jou1QODeWcBuboT" alt="Dr. Rezaei" class="w-[68px] h-[68px] rounded-full object-cover border-2 border-light-primary shrink-0" data-stitch-original-src="cbcc92dcc3beb6d3===../../images/avatar_doctor.jpg">
+            <div class="flex flex-col gap-gutter-xs min-w-0 flex-1">
+              <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Dr. Rezaei</span>
+              <span class="font-mono text-body-lg text-light-on-surface-muted tabular-nums whitespace-nowrap" data-design-text-token="body-lg">021 8877 4455</span>
+            </div>
+            <span class="material-symbols-outlined text-[36px] text-light-primary shrink-0" aria-hidden="true">chevron_right</span>
+          </a>
+        </li>
+      </ul>
+    </main>
+
+    <!-- Bottom Bar: 2 Huge Buttons -->
+    <footer class="px-page-margin py-gutter-md bg-light-surface border-t border-light-surface-container-high grid grid-cols-2 gap-gutter-md">
+      <a href="#contacts" class="min-h-[88px] px-gutter-sm rounded-lg bg-light-primary text-light-on-primary shadow-sm flex flex-col items-center justify-center gap-gutter-xs active:scale-95 transition-transform duration-tap-feedback focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-warning-amber">
+        <span class="material-symbols-outlined text-[40px]" aria-hidden="true">contacts</span>
+        <span class="font-label text-label-lg" data-design-text-token="label-lg">Contacts</span>
+      </a>
+
+      <a href="../emergency/Emergency.html" class="min-h-[88px] px-gutter-sm rounded-lg bg-end-red text-on-end-red shadow-sm flex flex-col items-center justify-center gap-gutter-xs active:scale-95 transition-transform duration-tap-feedback focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-warning-amber">
+        <span class="material-symbols-outlined text-[40px]" aria-hidden="true">emergency</span>
+        <span class="font-label text-label-lg" data-design-text-token="label-lg">Emergency</span>
+      </a>
+    </footer>
+
+  </div>
+
+
+</body></html>

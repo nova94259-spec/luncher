@@ -1,0 +1,6 @@
+{
+  "name": "Simple Caller — تماس ساده",
+  "description": "Accessible, high-contrast senior-friendly phone dialer and emergency caller supporting Persian (RTL), English (LTR), and Dark Mode.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
